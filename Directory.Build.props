@@ -1,12 +1,11 @@
 <Project>
   <PropertyGroup>
       <LangVersion>preview</LangVersion>
-      <Version>1.1.9</Version>
+      <Version>1.1.10</Version>
       <Copyright>Copyright © 2016-2026 Rafael 'Monoman' Teixeira</Copyright>
       <Notes>
-          - Update Target Frameworks to include .NET 11.0
           - Update Testing Dependencies
-          + Microsoft.NET.Test.Sdk  18.11.0 -> 18.12.0
+          + NUnit3TestAdapter       6.3.1   -> 6.4.0
       </Notes>
   </PropertyGroup>
 </Project>
